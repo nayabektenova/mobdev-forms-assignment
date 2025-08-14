@@ -78,6 +78,7 @@ export default function SignUpScreen() {
               <FormInput
                 name="email"
                 placeholder="Email"
+                autoCapitalize="none"
                 style={styles.input}
                 placeholderTextColor={DARK_PLACEHOLDER}
               />

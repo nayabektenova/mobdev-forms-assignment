@@ -60,6 +60,7 @@ export default function SignInScreen() {
               <FormInput
                 name="email"
                 placeholder="Email"
+                autoCapitalize="none"
                 style={styles.input}
                 placeholderTextColor={DARK_PLACEHOLDER}
               />
